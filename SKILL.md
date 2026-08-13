@@ -1,9 +1,15 @@
 ---
 name: youtube-to-course
 description: "Turn one YouTube lecture/tutorial video into a beautiful, interactive single-page HTML course in the learner's language. Use this skill whenever someone gives a YouTube link and wants to learn it interactively. Trigger on 'youtube to course,' 'turn this video into a course,' '把这个视频做成课程,' 'teach me this youtube video,' or a youtube.com/youtu.be link plus any course/teaching request. Zero-install sourcing: transcript + chapters via the built-in browser, official companion code as ground truth, screenshots fully degradable. Produces a self-contained HTML course with scroll-based navigation, redrawn animated diagrams, embedded quizzes, and code-with-plain-language side-by-side translations — same look and feel as codebase/text/pdf-to-course."
+license: MIT
+metadata:
+  author: Jia0612
+  version: "1.0"
 ---
 
 # YouTube-to-Course
+
+Requirements: filesystem, browser, and network access. Transcript availability varies by video and environment.
 
 Transform one YouTube teaching video into a stunning, interactive course. The output is a **directory** containing a pre-built `styles.css`, `main.js`, per-module HTML files, and an assembled `index.html` — open it directly in the browser with no setup (only external dependency: Google Fonts, with local font fallback).
 

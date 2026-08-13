@@ -49,7 +49,15 @@ Build and verify the interactive HTML course
 
 ## Quick Start
 
-### 1. Install the skill
+### Paste into a skills-compatible agent
+
+```text
+Install and use the Agent Skill from https://github.com/Jia0612/youtube-to-course
+```
+
+This requires an Agent Skills-compatible client with GitHub and filesystem access. Otherwise clone the repository and run `./install.sh` with `codex`, `claude`, `gemini`, `cursor`, `copilot`, or `opencode`.
+
+### 1. Install manually
 
 ```bash
 git clone https://github.com/Jia0612/youtube-to-course.git ~/.claude/skills/youtube-to-course
